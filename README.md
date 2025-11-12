@@ -22,4 +22,19 @@ docker-compose up -d
 ## Stack usado
 * MongoDB
 * Nestjs
+##
 
+
+5. Clonar el archivo __.env.template__ y renombrar la copia a __.env__
+
+6. LLenar las varibales de entorno definidas en el __.env_-
+
+7. ejecutar la aplicación en dev:
+```
+yarn start:dev
+```
+
+8. Reconstruir la base de datos con la semilla
+ ```
+ http://localhost:3000/api/v2/seed
+ ```
